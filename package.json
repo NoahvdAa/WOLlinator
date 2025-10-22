@@ -1,0 +1,17 @@
+{
+  "name": "WOLlinator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "matrix-js-sdk": "^39.0.0",
+    "wake_on_lan": "^1.0.0"
+  }
+}
